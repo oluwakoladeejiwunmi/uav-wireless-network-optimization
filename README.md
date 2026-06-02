@@ -13,13 +13,13 @@ This project combines machine learning and mathematical optimization techniques 
 
 ## Key Features
 
-- Generate customizable wireless network scenarios
-- Simulate users, hotspots, and UAV deployments
-- Cluster users using K-Means clustering
-- Formulate UAV placement as a MILP optimization problem
-- Solve optimization models using Gurobi
-- Evaluate coverage efficiency across different scenarios
-- Export simulation datasets in JSON format
+- Generate customizable wireless network scenarios.
+- Simulate users, hotspots, and UAV deployments.
+- Cluster users using K-Means clustering.
+- Formulate UAV placement as a MILP optimization problem.
+- Solve optimization models using Gurobi.
+- Evaluate coverage efficiency across different scenarios.
+- Export simulation datasets in JSON format.
 
 
 
@@ -35,33 +35,33 @@ This project combines machine learning and mathematical optimization techniques 
 
 ## Project Workflow
 
-1. Generate network topology
-2. Create user and hotspot distributions
-3. Apply K-Means clustering to group users
-4. Formulate the MILP optimization model
-5. Solve using Gurobi
-6. Determine optimal UAV deployment locations
-7. Analyze network coverage performance
+- Generate network topology.
+-  Create user and hotspot distributions.
+-   Apply K-Means clustering to group users.
+-  Simulate the MILP optimization model.
+-  Solve using Gurobi.
+-  Determine optimal UAV deployment locations.
+-   Analyze network coverage performance.
 
 
 ## Optimization Objective
 
 The model aims to:
 
-- Maximize user coverage
-- Minimize inefficient UAV deployment
-- Improve service availability in high-demand areas
-- Support scalable wireless network planning
+- Maximize user coverage.
+- Minimize inefficient UAV deployment.
+- Improve service availability in high-demand areas.
+- Support scalable wireless network planning.
 
----
 
-## Example Applications
 
-- Emergency communication networks
-- Disaster recovery operations
-- Large public events
-- Rural and remote connectivity
-- Temporary network expansion
+## Applications
+
+- Emergency communication networks.
+- Disaster recovery operations.
+- Large public events.
+- Rural and remote connectivity.
+- Temporary network expansion.
 
 
 
@@ -69,8 +69,8 @@ The model aims to:
 ## Results
 
 The optimization process identifies UAV deployment locations that provide maximum coverage for clustered user groups while satisfying network constraints.
-Performance can be evaluated through:
 
+Performance is evaluated through:
 - Coverage percentage
 - Number of served users
 - UAV utilization efficiency
